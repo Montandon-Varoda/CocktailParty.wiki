@@ -7,14 +7,14 @@ Le but est de faire un système qui fait automatiquement les mélange d'alcool. 
 
 <h2>Conception:</h2>
 <p>
-
+Il faut d'abord définir notre contrôleur car il nous indiquera le nombre de sortie possible. Le contrôleur doit avoir le wifi et le bluetooth si possible. J'ai pensé à l'ESP32, au Wipy et au Rapsberry PI zero W. 
 </p>
 
 <h2>Liste Matériel:</h2>
 <p>
 <table>
-<tr><th>Quantité</th><th>Matériel</th><th>Forniseur</th><th>N° d'article</th><th>Prix Unité</th><th>Prix</th></tr>
-<tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><th>Quantité</th><th>Matériel</th><th>Fournisseur</th><th>N° d'article</th><th>Prix Unité</th><th>Prix</th></tr>
+<tr><td>1</td><td>Raspberry PI zero W</td><td>PI-shop.ch</td><td>10752</td><td>17.50</td><td>17.50</td></tr>
 <tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>
