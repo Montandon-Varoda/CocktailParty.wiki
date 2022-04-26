@@ -5,6 +5,11 @@
 Le but est de faire un système qui fait automatiquement les mélange d'alcool. j'aimerai qu'on puisse choisir et faire ces mélange d'alcool depuis son téléphone mais quand même faire une interface avec des bouton pour faire les mélanges de base.
 </p>
 
+<h2>Conception:</h2>
+<p>
+
+</p>
+
 <h2>Liste Matériel:</h2>
 <p>
 <table>
