@@ -14,9 +14,7 @@ Il faut d'abord définir notre contrôleur car il nous indiquera le nombre de so
 <p>
 <table>
 <tr><th>Quantité</th><th>Matériel</th><th>Fournisseur</th><th>N° d'article</th><th>Prix Unité</th><th>Prix</th></tr>
-<tr><td>1</td><td>Raspberry PI zero W</td><td>PI-shop.ch</td><td>10752</td><td>17.50</td><td>17.50</td></tr>
-<tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>1</td><td>Raspberry PI zero W</td><td>PI-shop.ch</td><td>10752</td><td>17.50.-</td><td>17.50.-</td></tr>
+<tr><td>20</td><td>Pompe avec tuyau</td><td>bastelgarage.ch</td><td>421732</td><td>8.90.-</td><td>178.-</td></tr>
 </table>
 </p>
